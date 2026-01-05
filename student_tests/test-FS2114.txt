@@ -1,0 +1,33 @@
+Aluno: Ana Clara
+Série: 7º Ano
+Matéria: Matemática
+
+1) Quanto é 6 × 8?
+Resposta do aluno: 48
+
+2) Qual é o resultado de 45 ÷ 5?
+Resposta do aluno: 8
+
+3) Resolva: 3² + 4²
+Resposta do aluno: 25
+
+4) Qual é o valor de x na equação: x + 7 = 15?
+Resposta do aluno: 8
+
+5) Qual fração representa metade?
+Resposta do aluno: 2/4
+
+6) Quanto é 120 − 35?
+Resposta do aluno: 85
+
+7) Qual é o perímetro de um quadrado de lado 5 cm?
+Resposta do aluno: 20 cm
+
+8) Quanto é 9 × 7?
+Resposta do aluno: 54
+
+9) Qual é o resultado de 100 ÷ 4?
+Resposta do aluno: 25
+
+10) Quanto é 15 + 27?
+Resposta do aluno: 40

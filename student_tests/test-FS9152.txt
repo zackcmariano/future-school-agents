@@ -1,0 +1,33 @@
+Aluno: Luiz Tavares
+Série: 8º Ano
+Matéria: Matemática
+
+1) Resolva: 2x = 14
+Resposta do aluno: x = 7
+
+2) Quanto é 5³?
+Resposta do aluno: 125
+
+3) Qual é a raiz quadrada de 81?
+Resposta do aluno: 9
+
+4) Resolva: 10 + 3 × 4
+Resposta do aluno: 52
+
+5) Qual é o valor de x em: x − 9 = 11?
+Resposta do aluno: 20
+
+6) Quanto é 7 × 6 − 10?
+Resposta do aluno: 32
+
+7) Um triângulo tem lados 3, 4 e 5. Ele é:
+Resposta do aluno: Equilátero
+
+8) Quanto é 144 ÷ 12?
+Resposta do aluno: 12
+
+9) Qual é a porcentagem de 50 em 200?
+Resposta do aluno: 25%
+
+10) Quanto é 8²?
+Resposta do aluno: 64
