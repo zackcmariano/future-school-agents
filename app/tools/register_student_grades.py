@@ -23,24 +23,19 @@ def _initialize_db():
 
 
 def register_student_grades(
-    student_id: str,
+    student_name: str,
+    student_grade: str,
     subject: str,
-    exam_name: str,
-    grade: float,
-    summary: str = ""
+    exam_code: str,
+    exam_title: str,
+    total_questions: int,
+    correct_answers: int,
+    wrong_answers: int,
+    final_grade: float,
+    teacher_notes: str = ""
 ) -> str:
     """
-    Persist a student's grade into the academic database.
-
-    Args:
-        student_id (str): Student identifier
-        subject (str): Subject name
-        exam_name (str): Exam name or code
-        grade (float): Final numeric grade
-        summary (str): Summary of correct and incorrect answers
-
-    Returns:
-        str: Confirmation message
+    Persist a student's exam result in a normalized format.
     """
 
     _initialize_db()
@@ -49,22 +44,32 @@ def register_student_grades(
         cursor = conn.cursor()
         cursor.execute("""
             INSERT INTO student_grades (
-                student_id,
+                student_name,
+                student_grade,
                 subject,
-                exam_name,
-                grade,
-                summary
-            ) VALUES (?, ?, ?, ?, ?)
+                exam_code,
+                exam_title,
+                total_questions,
+                correct_answers,
+                wrong_answers,
+                final_grade,
+                teacher_notes
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (
-            student_id,
+            student_name,
+            student_grade,
             subject,
-            exam_name,
-            grade,
-            summary
+            exam_code,
+            exam_title,
+            total_questions,
+            correct_answers,
+            wrong_answers,
+            final_grade,
+            teacher_notes
         ))
         conn.commit()
 
     return (
-        f"Grade recorded for student '{student_id}' "
-        f"in subject '{subject}' with grade {grade}."
+        f"Grade recorded for {student_name} "
+        f"({student_grade}) - {subject}."
     )
